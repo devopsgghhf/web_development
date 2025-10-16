@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: 2px solid red;
+    background-color: cadetblue;
+    text-align: center;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 0 10px 0 black;
+}
+
+.score{
+    text-align: right;
+    margin-right: 5px;
+    margin-top: 5px;
+    color:burlywood
+}
+
+.question{
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#input{
+    border: none;
+    outline: none;
+    border-radius: 3px;
+    padding: 7px;
+    margin-bottom: 8px;
+}
+
+#submit{
+    margin-bottom: 10px;
+    width: 40%;
+    background-color: cornflowerblue;
+    border: 2px solid lightcoral;
+    border-radius: 20px;
+}

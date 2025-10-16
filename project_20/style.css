@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: blueviolet;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: 2px solid red;
+    width: 200px;
+    border-radius: 7px;
+    text-align: center;
+    background-color: azure;
+}
+
+.month{
+    width: 100%;
+    background-color: rgb(126, 246, 150);
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
+
+.day{
+    margin-bottom: 3px;
+}
+
+.date{
+    font-size:3rem;
+    margin-bottom: 3px;
+}

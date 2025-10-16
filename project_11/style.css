@@ -1,0 +1,83 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    perspective: 1000px; /* enables 3D effect */
+}
+
+.container {
+    cursor: pointer;
+    transform-style: preserve-3d; /* makes children respect 3D transforms */
+}
+
+span {
+    font-size: 5rem;
+    color: cadetblue;
+    line-height: 1;
+    display: inline-block;
+    transition: transform 0.5s ease;
+    transform-origin: center;
+}
+
+span.active {
+    animation: jump3d 1.5s ease-in-out forwards;
+}
+
+@keyframes jump3d {
+    0% {
+        transform: rotateX(0deg) rotateY(0deg) scale(1) translateY(0);
+    }
+    50% {
+        transform: rotateX(180deg) rotateY(180deg) scale(2.2) translateY(-150px);
+    }
+    100% {
+        transform: rotateX(360deg) rotateY(360deg) scale(1) translateY(0);
+    }
+}
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    cursor: pointer;
+}
+
+span{
+    font-size: 5rem;
+    color: cadetblue;
+    line-height: 1;
+    display: inline-block;
+}
+
+span.active{
+    animation: jump 2s ease-in-out;
+}
+
+
+@keyframes jump {
+    0%{
+        transform: translate(0,0) rotate(180);
+    }
+    100%{
+        transform: scale(2.5) translate(0,-150px);
+    }
+    
+} */

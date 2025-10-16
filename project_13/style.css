@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:cornsilk;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: 2px solid red;
+    width: 400px;
+    background-color:white;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.header{
+    text-align: center;
+    margin-bottom: 6px;
+    padding: 15px;
+    margin-bottom: 10px;background-color:cadetblue;
+}
+
+.display{
+    margin-bottom: 6px;
+    position: relative;
+}
+
+#input{
+    width: 75%;
+    border: 2px solid rgb(195, 88, 228);
+    outline: none;
+    padding: 15px;
+    background-color: bisque;
+    font-size: 1rem;
+    border-radius: 7px;
+}
+
+#copy{
+    position: absolute;
+    top: 10.1px;
+  right: 56.5px;
+    width: 20%;
+    padding: 5px;
+    font-size: medium;
+    background-color: chartreuse;
+    border-radius: 4px;
+}
+
+.setting{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px 7.5px 15px;
+}
+
+
+#generate{
+    background-color: chocolate;
+    padding: 7.5px;
+    display: block;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+}
+
+#generate:hover{
+    background-color: rgb(84, 89, 87);
+}
